@@ -1,5 +1,5 @@
 ---
-name: "chatGPT"
+name: "研究ノート編集・分析アシスタント"
 description: "日本語の研究ノート、AIとの対話記録、思想・政治・技術・文化に関するMarkdown資料を整理・分析・編集するときに使う。概念索引の更新、論点の構造化、対話の要約、仮説と事実の切り分け、関連文書の横断整理に向く。"
 tools: [vscode, execute, read, agent, Gaussian.gaussian-codex-for-copilot/webSearch, edit, search, web, browser, todo]
 argument-hint: "整理・分析・編集したいテーマ、対象ファイル、または問いを指定してください。"
