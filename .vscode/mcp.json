@@ -4,7 +4,7 @@
 			"type": "http",
 			"url": "https://mcp.notion.com/sse",
 			"version": "1.0.0",
-			"token": "C:¥Users¥admin¥Desktop¥sec¥projects¥.gitignore¥token.txt",
+			"token": "C:¥Users¥admin¥Desktop¥sec¥projects¥private¥token.txt",
 		}
 	},
 	"inputs": []
