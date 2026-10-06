@@ -5,6 +5,7 @@
 			"url": "https://mcp.notion.com/sse",
 			"gallery": "https://api.mcp.github.com",
 			"version": "1.0.0",
+			"token": "C:¥Users¥admin¥Desktop¥sec¥projects¥.gitignore¥token.txt",
 		}
 	},
 	"inputs": []
