@@ -84,11 +84,14 @@
 - **市場の偶像化** — 市場・貨幣・成長率など、人間が作った制度や指標が超越的な命令として扱われ、人間の時間・健康・生命を従属させる構造。
   - 参照: [14_自然と資本・聖書と市場_議論ノート.md（市場の偶像化）](14_自然と資本・聖書と市場_議論ノート.md#6-市場の偶像化何がいけにえになるのか)
   - 参照: [10_claude_haber_bosch_dialogue.md](10_claude_haber_bosch_dialogue.md)
+  - 出典: [Idolatry (Encyclopaedia Britannica)](https://www.britannica.com/topic/idolatry)
 - **社会的市場経済** — 私有財産と競争を認めつつ、市場を共同体・社会保障・連帯の制度の中に位置づける考え方。
   - 参照: [14_自然と資本・聖書と市場_議論ノート.md（CDU/CSUと社会的市場経済）](14_自然と資本・聖書と市場_議論ノート.md#2-cducsuと社会的市場経済市場を道具として位置づける)
+  - 出典: [Social market economy (Encyclopaedia Britannica)](https://www.britannica.com/topic/social-market-economy)
 - **豊かさの再定義** — 消費量や所得だけでなく、時間・健康・安全・人間関係・共有可能性などを生活の質として評価する視点。
   - 参照: [14_自然と資本・聖書と市場_議論ノート.md（生活水準を何で測るか）](14_自然と資本・聖書と市場_議論ノート.md#11-生活水準を何で測るか消費量と生活の質)
   - 参照: [14_自然と資本・聖書と市場_議論ノート.md（聖書との再接続）](14_自然と資本・聖書と市場_議論ノート.md#13-聖書との再接続所有の目的と共有できる豊かさ)
+  - 出典: [measuring well-being and progress](https://www.oecd.org/en/topics/sub-issues/measuring-well-being-and-progress.html)
 
 ### 努力・階層・尊厳
 
