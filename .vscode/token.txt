@@ -1,3 +1,0 @@
-{
-"token": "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"
-}
